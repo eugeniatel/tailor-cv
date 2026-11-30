@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tailor CV"
+  short_description: "Generate a fact-locked, tailored CV"
+  default_prompt: "Use $tailor-cv with this job description or public job URL."
